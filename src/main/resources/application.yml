@@ -1,0 +1,22 @@
+spring:
+  datasource:
+    url: jdbc:h2:mem:tasks;DB_CLOSE_DELAY=-1
+    username: sa
+    password:
+  jpa:
+    hibernate:
+      ddl-auto: create-drop   # fine for practice; production uses validate + Flyway/Liquibase
+    open-in-view: false       # forces you to handle lazy loading properly
+    show-sql: true            # watch the SQL Hibernate runs (spot N+1 here!)
+    properties:
+      hibernate:
+        format_sql: true
+  h2:
+    console:
+      enabled: true           # http://localhost:8080/h2-console  (JDBC URL: jdbc:h2:mem:tasks)
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info,metrics
