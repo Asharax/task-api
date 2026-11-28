@@ -3,11 +3,10 @@
 A small REST API for managing tasks, built with Java 11 and Spring Boot 2.7.
 
 **Live demo:** https://task-api-asharax-dev.apps.rm3.7wse.p1.openshiftapps.com/ (opens the interactive Swagger UI; deployed on OpenShift)
+**Stack:** Spring Web · Spring Data JPA (Hibernate) · H2 · Bean Validation · Actuator · springdoc-openapi (Swagger UI) · Docker · OpenShift
 
 ## Features
 - CRUD endpoints under `/api/tasks`
-- //carry bellow up right under live demo later.
-- **Stack:** Spring Web · Spring Data JPA (Hibernate) · H2 · Bean Validation · Actuator · springdoc-openapi (Swagger UI) · Docker · OpenShift
 
 - Request validation with field-level error messages
 - Global error handling (400 / 404 / 409)
