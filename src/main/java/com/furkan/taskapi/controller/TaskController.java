@@ -2,12 +2,11 @@ package com.furkan.taskapi.controller;
 
 import com.furkan.taskapi.domain.Task;
 import com.furkan.taskapi.service.TaskService;
+import jakarta.validation.Valid;
 import org.springframework.http.HttpStatus;
 import org.springframework.web.bind.annotation.*;
 
-import javax.validation.Valid;
 import java.util.List;
-import java.util.Map;
 
 @RestController
 @RequestMapping("/api/tasks")
